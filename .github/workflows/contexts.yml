@@ -11,4 +11,11 @@ jobs:
           echo "github.workspace: ${{ github.workspace }}" # ステップのワーキングディレクトリ
           echo "github.repository: ${{ github.repository }}"
           echo "github.repository.owner: ${{ github.repository_owner }}"
-          echo "github.event: ${{ github.event }}" # トリガーになったイベント
+          echo "github.event: ${{ github.event }}" # トリガーになったイベント（Object型）
+          echo "github.event.pull_request.title: ${{ github.event.pull_request.title }}" # トリガーになったイベント
+          echo "runner.name: ${{ runner.name }}"
+          echo "runner.os: ${{ runner.os }}"
+          echo "runner.arch: ${{ runner.arch }}"
+          echo "runner.temp: ${{ runner.temp }}"
+          echo "runner.tool_cache: ${{ runner.tool_cache }}"
+          echo "runner.debug: ${{ runner.debug }}"
