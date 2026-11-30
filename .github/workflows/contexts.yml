@@ -4,10 +4,11 @@ jobs:
   print:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "github.actor: ${{ github.actor }}"
-      - run: echo "github.run_id: ${{ github.run_id }}"
-      - run: echo "github.head_ref: ${{ github.head_ref }}"
-      - run: echo "github.workspace: ${{ github.workspace }}" # ステップのワーキングディレクトリ
-      - run: echo "github.repository: ${{ github.repository }}"
-      - run: echo "github.repository.owner: ${{ github.repository_owner }}"
-      - run: echo "github.event: ${{ github.event }}" # トリガーになったイベント
+      - run: |
+        echo "github.actor: ${{ github.actor }}"
+        echo "github.run_id: ${{ github.run_id }}"
+        echo "github.head_ref: ${{ github.head_ref }}"
+        echo "github.workspace: ${{ github.workspace }}" # ステップのワーキングディレクトリ
+        echo "github.repository: ${{ github.repository }}"
+        echo "github.repository.owner: ${{ github.repository_owner }}"
+        echo "github.event: ${{ github.event }}" # トリガーになったイベント
