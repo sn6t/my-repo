@@ -1,0 +1,9 @@
+name: Status check functions
+on: push
+jobs:
+    fail:
+        runs-on: ubuntu-latest
+        steps:
+            - run: exit 1
+            - run: echo "Hello"
+              if: ${{ failure() }} # 手前の処理がexit 1で失敗しているので、failure()は常にtrueになり、echo "Hello"は常に実行される
